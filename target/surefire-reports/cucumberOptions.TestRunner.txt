@@ -1,0 +1,904 @@
+-------------------------------------------------------------------------------
+Test set: cucumberOptions.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 90, Failures: 0, Errors: 90, Skipped: 0, Time elapsed: 1,813.614 s <<< FAILURE! - in cucumberOptions.TestRunner
+To  add more products to cart(To verify adding more products)  Time elapsed: 63.534 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To  add more products to cart(To verify adding more products)  Time elapsed: 63.534 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To  add more products to cart(To verify adding more products)  Time elapsed: 63.534 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the same products is displayed in the cart page #1(To verify all the details in cart Page and user is able to sucefully place the order)  Time elapsed: 60.317 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the same products is displayed in the cart page #1(To verify all the details in cart Page and user is able to sucefully place the order)  Time elapsed: 60.318 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the same products is displayed in the cart page #1(To verify all the details in cart Page and user is able to sucefully place the order)  Time elapsed: 60.319 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the same products is displayed in the cart page #2(To verify all the details in cart Page and user is able to sucefully place the order)  Time elapsed: 60.263 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the same products is displayed in the cart page #2(To verify all the details in cart Page and user is able to sucefully place the order)  Time elapsed: 60.264 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the same products is displayed in the cart page #2(To verify all the details in cart Page and user is able to sucefully place the order)  Time elapsed: 60.265 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the delete button is working properly the cart page(To verify all the details in cart Page and user is able to sucefully place the order)  Time elapsed: 60.25 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the delete button is working properly the cart page(To verify all the details in cart Page and user is able to sucefully place the order)  Time elapsed: 60.251 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the delete button is working properly the cart page(To verify all the details in cart Page and user is able to sucefully place the order)  Time elapsed: 60.252 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify only mobile phones are displayed(To verify the categories)  Time elapsed: 60.256 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify only mobile phones are displayed(To verify the categories)  Time elapsed: 60.256 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify only mobile phones are displayed(To verify the categories)  Time elapsed: 60.257 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify only laptops are displayed(To verify the categories)  Time elapsed: 60.31 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify only laptops are displayed(To verify the categories)  Time elapsed: 60.31 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify only laptops are displayed(To verify the categories)  Time elapsed: 60.311 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify only monitors are displayed(To verify the categories)  Time elapsed: 60.23 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify only monitors are displayed(To verify the categories)  Time elapsed: 60.232 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify only monitors are displayed(To verify the categories)  Time elapsed: 60.233 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the same product is displayed in landing page and product details page(To verify the categories)  Time elapsed: 60.251 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the same product is displayed in landing page and product details page(To verify the categories)  Time elapsed: 60.251 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the same product is displayed in landing page and product details page(To verify the categories)  Time elapsed: 60.252 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the place order button in cart page #1(To verify the place order)  Time elapsed: 60.26 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the place order button in cart page #1(To verify the place order)  Time elapsed: 60.26 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the place order button in cart page #1(To verify the place order)  Time elapsed: 60.261 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the place order button in cart page #2(To verify the place order)  Time elapsed: 60.184 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the place order button in cart page #2(To verify the place order)  Time elapsed: 60.185 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the place order button in cart page #2(To verify the place order)  Time elapsed: 60.185 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error messages in place order(To verify the place order)  Time elapsed: 60.263 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error messages in place order(To verify the place order)  Time elapsed: 60.263 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error messages in place order(To verify the place order)  Time elapsed: 60.264 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error messages in place order if the user does not enter credit card(To verify the place order)  Time elapsed: 60.326 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error messages in place order if the user does not enter credit card(To verify the place order)  Time elapsed: 60.327 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error messages in place order if the user does not enter credit card(To verify the place order)  Time elapsed: 60.327 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error messages in place order if the user does not enter name(To verify the place order)  Time elapsed: 60.198 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error messages in place order if the user does not enter name(To verify the place order)  Time elapsed: 60.199 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error messages in place order if the user does not enter name(To verify the place order)  Time elapsed: 60.199 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the sucessfull order(To verify the place order)  Time elapsed: 60.234 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the sucessfull order(To verify the place order)  Time elapsed: 60.234 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the sucessfull order(To verify the place order)  Time elapsed: 60.235 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate Contact link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.322 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate Contact link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.322 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate Contact link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.323 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate About Us link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.21 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate About Us link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.211 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate About Us link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.212 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate cart link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.28 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate cart link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.281 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate cart link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.281 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate Login link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.224 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate Login link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.224 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate Login link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.225 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate Sign up link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.254 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate Sign up link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.254 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate Sign up link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.255 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate Home link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.205 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate Home link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.206 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To validate Home link in the shop headers(To validate all the headers link in the Shop Home Page)  Time elapsed: 60.206 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user does not enter username and password in Signup(To validate Signup and Login features)  Time elapsed: 60.286 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user does not enter username and password in Signup(To validate Signup and Login features)  Time elapsed: 60.287 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user does not enter username and password in Signup(To validate Signup and Login features)  Time elapsed: 60.287 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters only username in Signup(To validate Signup and Login features)  Time elapsed: 60.237 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters only username in Signup(To validate Signup and Login features)  Time elapsed: 60.238 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters only username in Signup(To validate Signup and Login features)  Time elapsed: 60.238 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters only password in Signup(To validate Signup and Login features)  Time elapsed: 60.242 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters only password in Signup(To validate Signup and Login features)  Time elapsed: 60.242 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters only password in Signup(To validate Signup and Login features)  Time elapsed: 60.243 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters alredy existing username is displayed(To validate Signup and Login features)  Time elapsed: 60.251 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters alredy existing username is displayed(To validate Signup and Login features)  Time elapsed: 60.251 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters alredy existing username is displayed(To validate Signup and Login features)  Time elapsed: 60.252 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the sucessful message for signup(To validate Signup and Login features)  Time elapsed: 60.214 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the sucessful message for signup(To validate Signup and Login features)  Time elapsed: 60.214 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the sucessful message for signup(To validate Signup and Login features)  Time elapsed: 60.215 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user does not enter username and password in Login(To validate Signup and Login features)  Time elapsed: 60.187 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user does not enter username and password in Login(To validate Signup and Login features)  Time elapsed: 60.188 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user does not enter username and password in Login(To validate Signup and Login features)  Time elapsed: 60.188 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters wrong password in Login(To validate Signup and Login features)  Time elapsed: 60.224 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters wrong password in Login(To validate Signup and Login features)  Time elapsed: 60.224 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters wrong password in Login(To validate Signup and Login features)  Time elapsed: 60.225 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters invalid username in Login(To validate Signup and Login features)  Time elapsed: 60.225 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters invalid username in Login(To validate Signup and Login features)  Time elapsed: 60.225 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the error message if user enters invalid username in Login(To validate Signup and Login features)  Time elapsed: 60.226 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the sucessful Login(To validate Signup and Login features)  Time elapsed: 60.212 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the sucessful Login(To validate Signup and Login features)  Time elapsed: 60.213 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the sucessful Login(To validate Signup and Login features)  Time elapsed: 60.214 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the logout(To validate Signup and Login features)  Time elapsed: 60.256 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the logout(To validate Signup and Login features)  Time elapsed: 60.257 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
+To verify the logout(To validate Signup and Login features)  Time elapsed: 60.257 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DESKTOP-MILPBGR', ip: '192.168.1.9'
+Caused by: org.openqa.selenium.WebDriverException: 
+Timed out waiting for driver process to start.
+Build info: version: '4.9.1', revision: 'eb2032df7f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.14'
+Driver info: driver.version: FirefoxDriver
+
